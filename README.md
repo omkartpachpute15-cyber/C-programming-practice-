@@ -1,2 +1,2 @@
 # C-programming-practice-
-My daily C programming practice during my cse course 
+My C programming practice during my cse course 
